@@ -121,6 +121,39 @@
     "Submitted By": "Cary Cary"
   },
   {
+    "Seller Name": "ST LOUIS 3 2022 LLC",
+    "Service Address": "1817 CEDAR GLEN DR",
+    "Zip Code": "63114",
+    "Locator": "16L530697",
+    "Quote ID": "561688",
+    "Quote Amount": "$7053.14",
+    "Closing Date": "12/07/2026",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "ST LOUIS 3 2022 LLC",
+    "Service Address": "9706 CEDAR GLEN DR",
+    "Zip Code": "63114",
+    "Locator": "16L530697",
+    "Quote ID": "561687",
+    "Quote Amount": "$15223.80",
+    "Closing Date": "12/07/2026",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "ST LOUIS 3 2022 LLC",
+    "Service Address": "9700 CEDAR GLEN DR",
+    "Zip Code": "63114",
+    "Locator": "16L530697",
+    "Quote ID": "561686",
+    "Quote Amount": "$29898.59",
+    "Closing Date": "12/07/2026",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
     "Seller Name": "IB ST LOUIS 3 LLC",
     "Service Address": "8450 PLAZAROCK CT",
     "Zip Code": "63114",
@@ -759,17 +792,6 @@
     "Submitted By": "Cary Cary"
   },
   {
-    "Seller Name": "DAVID BREWER",
-    "Service Address": "9513 ALDO DR",
-    "Zip Code": "63123",
-    "Locator": "26J241402",
-    "Quote ID": "562101",
-    "Quote Amount": "$2649.42",
-    "Closing Date": "12/17/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
     "Seller Name": "L FERGUSON EQUITY INVESTMENTS",
     "Service Address": "2960 CANFIELD DR",
     "Zip Code": "63136",
@@ -990,6 +1012,17 @@
     "Submitted By": "Cary Cary"
   },
   {
+    "Seller Name": "LAURA DOWNER",
+    "Service Address": "9154 CHURCH RD",
+    "Zip Code": "63137",
+    "Locator": "63570001400",
+    "Quote ID": "562803",
+    "Quote Amount": "$8171.99",
+    "Closing Date": "12/21/2026",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
     "Seller Name": "VICKI, WILLIAMS, THOMAS HEADY",
     "Service Address": "122 POWELL AVE",
     "Zip Code": "63135",
@@ -1129,39 +1162,6 @@
     "Quote ID": "531267",
     "Quote Amount": "Pending",
     "Closing Date": "02/24/2026",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "ST LOUIS 3 2022 LLC",
-    "Service Address": "1817 CEDAR GLEN DR",
-    "Zip Code": "63114",
-    "Locator": "16L530697",
-    "Quote ID": "561688",
-    "Quote Amount": "Pending",
-    "Closing Date": "12/07/2026",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "ST LOUIS 3 2022 LLC",
-    "Service Address": "9706 CEDAR GLEN DR",
-    "Zip Code": "63114",
-    "Locator": "16L530697",
-    "Quote ID": "561687",
-    "Quote Amount": "Pending",
-    "Closing Date": "12/07/2026",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "ST LOUIS 3 2022 LLC",
-    "Service Address": "9700 CEDAR GLEN DR",
-    "Zip Code": "63114",
-    "Locator": "16L530697",
-    "Quote ID": "561686",
-    "Quote Amount": "Pending",
-    "Closing Date": "12/07/2026",
     "Stage": "In Progress",
     "Submitted By": "Cary Cary"
   },
@@ -1375,6 +1375,17 @@
     "Submitted By": "Cary Cary"
   },
   {
+    "Seller Name": "PASHELL J KNUCKLES",
+    "Service Address": "5063 BRISTOL ROCK RD",
+    "Zip Code": "63033",
+    "Locator": "08G310201",
+    "Quote ID": "563360",
+    "Quote Amount": "Pending",
+    "Closing Date": "12/15/2026",
+    "Stage": "In Progress",
+    "Submitted By": "Cary Cary"
+  },
+  {
     "Seller Name": "BRITTANY ARTIS",
     "Service Address": "3863 LAFAYETTE AVE",
     "Zip Code": "63110",
@@ -1404,17 +1415,6 @@
     "Quote ID": "562839",
     "Quote Amount": "Pending",
     "Closing Date": "12/20/2026",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "LAURA DOWNER",
-    "Service Address": "9154 CHURCH RD",
-    "Zip Code": "63137",
-    "Locator": "63570001400",
-    "Quote ID": "562803",
-    "Quote Amount": "Pending",
-    "Closing Date": "12/21/2026",
     "Stage": "In Progress",
     "Submitted By": "Cary Cary"
   },
