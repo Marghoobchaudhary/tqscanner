@@ -803,6 +803,17 @@
     "Submitted By": "Cary Cary"
   },
   {
+    "Seller Name": "PASHELL J KNUCKLES",
+    "Service Address": "5063 BRISTOL ROCK RD",
+    "Zip Code": "63033",
+    "Locator": "08G310201",
+    "Quote ID": "563360",
+    "Quote Amount": "$8283.70",
+    "Closing Date": "12/15/2026",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
     "Seller Name": "RICHARD C WERNER",
     "Service Address": "2 ROLLING HILLS DR",
     "Zip Code": "63033",
@@ -1320,6 +1331,17 @@
     "Submitted By": "Cary Cary"
   },
   {
+    "Seller Name": "FIDEI TRUST",
+    "Service Address": "510 LINWOOD BLVD",
+    "Zip Code": "63122",
+    "Locator": "22N321261",
+    "Quote ID": "563081",
+    "Quote Amount": "$6602.73",
+    "Closing Date": "12/22/2026",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
     "Seller Name": "HASSAN HASKINS",
     "Service Address": "3144 CHIPPEWA ST",
     "Zip Code": "63118",
@@ -1349,6 +1371,17 @@
     "Quote ID": "562369",
     "Quote Amount": "$5344.68",
     "Closing Date": "12/22/2026",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "AHMAD INVESTMENTS INC",
+    "Service Address": "9827 LEWIS AND CLARK BLVD",
+    "Zip Code": "63136",
+    "Locator": "11F220060",
+    "Quote ID": "563743",
+    "Quote Amount": "$1473.08",
+    "Closing Date": "12/27/2026",
     "Stage": "Pending Close",
     "Submitted By": "Cary Cary"
   },
@@ -1386,17 +1419,6 @@
     "Submitted By": "Cary Cary"
   },
   {
-    "Seller Name": "PASHELL J KNUCKLES",
-    "Service Address": "5063 BRISTOL ROCK RD",
-    "Zip Code": "63033",
-    "Locator": "08G310201",
-    "Quote ID": "563360",
-    "Quote Amount": "Pending",
-    "Closing Date": "12/15/2026",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
     "Seller Name": "PATRICIA A HALEY",
     "Service Address": "9954 DUKE DR",
     "Zip Code": "63136",
@@ -1408,13 +1430,24 @@
     "Submitted By": "Cary Cary"
   },
   {
-    "Seller Name": "FIDEI TRUST",
-    "Service Address": "510 LINWOOD BLVD",
-    "Zip Code": "63122",
-    "Locator": "22N321261",
-    "Quote ID": "563081",
+    "Seller Name": "QLM ENTERPRISES LLC",
+    "Service Address": "1237 FARGO DR",
+    "Zip Code": "63135",
+    "Locator": "12H641132",
+    "Quote ID": "563745",
     "Quote Amount": "Pending",
-    "Closing Date": "12/22/2026",
+    "Closing Date": "12/27/2026",
+    "Stage": "In Progress",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "QLM ENTERPRISE LLC",
+    "Service Address": "3204 GARY DR",
+    "Zip Code": "63121",
+    "Locator": "15H330123",
+    "Quote ID": "563744",
+    "Quote Amount": "Pending",
+    "Closing Date": "12/27/2026",
     "Stage": "In Progress",
     "Submitted By": "Cary Cary"
   }
