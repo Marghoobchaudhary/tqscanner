@@ -1,38 +1,5 @@
 [
   {
-    "Seller Name": "ERIN RANDALL",
-    "Service Address": "2218 ALBERTA ST",
-    "Zip Code": "63118",
-    "Locator": "25630000700",
-    "Quote ID": "562102",
-    "Quote Amount": "$3301.95",
-    "Closing Date": "12/10/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "BETTY S HILL",
-    "Service Address": "5042 ALABAMA AVE",
-    "Zip Code": "63111",
-    "Locator": "28060000200",
-    "Quote ID": "561936",
-    "Quote Amount": "$2004.28",
-    "Closing Date": "12/10/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "TERRILYN LEWIS-CLARDY",
-    "Service Address": "4719 BESSIE CT",
-    "Zip Code": "63115",
-    "Locator": "44040202000",
-    "Quote ID": "561204",
-    "Quote Amount": "$361.34",
-    "Closing Date": "12/10/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
     "Seller Name": "STEPHANIE T HENRY",
     "Service Address": "4631 VARRELMANN AVE",
     "Zip Code": "63116",
@@ -759,6 +726,17 @@
     "Submitted By": "Cary Cary"
   },
   {
+    "Seller Name": "JIMMIE BILLINGSLEY",
+    "Service Address": "4236 19TH ST",
+    "Zip Code": "63107",
+    "Locator": "24380500160",
+    "Quote ID": "563878",
+    "Quote Amount": "$13099.62",
+    "Closing Date": "12/28/2026",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
     "Seller Name": "HASSAN LLC",
     "Service Address": "4235 ATHLONE AVE",
     "Zip Code": "63115",
@@ -776,6 +754,17 @@
     "Locator": "62780000500",
     "Quote ID": "563876",
     "Quote Amount": "$957.12",
+    "Closing Date": "12/28/2026",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "NO OPTIONS ACQUSITIONS LLC",
+    "Service Address": "5707 MAPLE AVE",
+    "Zip Code": "63112",
+    "Locator": "48650003700",
+    "Quote ID": "563875",
+    "Quote Amount": "$2614.44",
     "Closing Date": "12/28/2026",
     "Stage": "Pending Close",
     "Submitted By": "Cary Cary"
@@ -810,6 +799,17 @@
     "Quote ID": "563746",
     "Quote Amount": "$8017.56",
     "Closing Date": "12/28/2026",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "EXTEND HOLDINGS LLC",
+    "Service Address": "756 S 4TH ST",
+    "Zip Code": "63102",
+    "Locator": "00760000350",
+    "Quote ID": "564029",
+    "Quote Amount": "$943.39",
+    "Closing Date": "12/29/2026",
     "Stage": "Pending Close",
     "Submitted By": "Cary Cary"
   },
@@ -880,35 +880,35 @@
     "Submitted By": "Cary Cary"
   },
   {
-    "Seller Name": "PATRICIA A HALEY",
-    "Service Address": "9954 DUKE DR",
-    "Zip Code": "63136",
-    "Locator": "11F230511",
-    "Quote ID": "562839",
+    "Seller Name": "DIANE M PERRY",
+    "Service Address": "1290 PURCELL AVE",
+    "Zip Code": "63133",
+    "Locator": "17J641228",
+    "Quote ID": "564122",
     "Quote Amount": "Pending",
-    "Closing Date": "12/20/2026",
+    "Closing Date": "12/30/2026",
     "Stage": "In Progress",
     "Submitted By": "Cary Cary"
   },
   {
-    "Seller Name": "JIMMIE BILLINGSLEY",
-    "Service Address": "4236 19TH ST",
-    "Zip Code": "63107",
-    "Locator": "24380500160",
-    "Quote ID": "563878",
+    "Seller Name": "TAWANA L AUSTIN",
+    "Service Address": "11527 CARAWAY CT",
+    "Zip Code": "63138",
+    "Locator": "09E610131",
+    "Quote ID": "564140",
     "Quote Amount": "Pending",
-    "Closing Date": "12/28/2026",
+    "Closing Date": "01/04/2027",
     "Stage": "In Progress",
     "Submitted By": "Cary Cary"
   },
   {
-    "Seller Name": "NO OPTIONS ACQUSITIONS LLC",
-    "Service Address": "5707 MAPLE AVE",
-    "Zip Code": "63112",
-    "Locator": "48650003700",
-    "Quote ID": "563875",
+    "Seller Name": "DYLAN AWTREY",
+    "Service Address": "395 GOETZ AVE",
+    "Zip Code": "63125",
+    "Locator": "27G411871",
+    "Quote ID": "564141",
     "Quote Amount": "Pending",
-    "Closing Date": "12/28/2026",
+    "Closing Date": "01/06/2027",
     "Stage": "In Progress",
     "Submitted By": "Cary Cary"
   }
