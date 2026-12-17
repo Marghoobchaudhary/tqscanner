@@ -770,12 +770,45 @@
     "Submitted By": "Cary Cary"
   },
   {
+    "Seller Name": "SHAWN DEAL",
+    "Service Address": "10525 LOTHIAN CIR",
+    "Zip Code": "63137",
+    "Locator": "11D431152",
+    "Quote ID": "564724",
+    "Quote Amount": "$2135.84",
+    "Closing Date": "01/05/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
     "Seller Name": "CECIL PEETS",
     "Service Address": "6835 NORMANDALE DR",
     "Zip Code": "63121",
     "Locator": "15H220123",
     "Quote ID": "564723",
     "Quote Amount": "$77.89",
+    "Closing Date": "01/05/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "ZIJAD JUSIC",
+    "Service Address": "8410 TENNESSEE AVE",
+    "Zip Code": "63125",
+    "Locator": "26G510199",
+    "Quote ID": "564720",
+    "Quote Amount": "$-912.21",
+    "Closing Date": "01/05/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "KAREN CONNOR",
+    "Service Address": "568 STRATFORD AVE",
+    "Zip Code": "63130",
+    "Locator": "18J420493",
+    "Quote ID": "564719",
+    "Quote Amount": "$-571.14",
     "Closing Date": "01/05/2027",
     "Stage": "Pending Close",
     "Submitted By": "Cary Cary"
@@ -891,17 +924,6 @@
     "Submitted By": "Cary Cary"
   },
   {
-    "Seller Name": "SHAWN DEAL",
-    "Service Address": "10525 LOTHIAN CIR",
-    "Zip Code": "63137",
-    "Locator": "11D431152",
-    "Quote ID": "564724",
-    "Quote Amount": "Pending",
-    "Closing Date": "01/05/2027",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
     "Seller Name": "LEVI CALMESE",
     "Service Address": "18 CYNTHIANA CT",
     "Zip Code": "63031",
@@ -918,28 +940,6 @@
     "Zip Code": "63125",
     "Locator": "27H630286",
     "Quote ID": "564721",
-    "Quote Amount": "Pending",
-    "Closing Date": "01/05/2027",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "ZIJAD JUSIC",
-    "Service Address": "8410 TENNESSEE AVE",
-    "Zip Code": "63125",
-    "Locator": "26G510199",
-    "Quote ID": "564720",
-    "Quote Amount": "Pending",
-    "Closing Date": "01/05/2027",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "KAREN CONNOR",
-    "Service Address": "568 STRATFORD AVE",
-    "Zip Code": "63130",
-    "Locator": "18J420493",
-    "Quote ID": "564719",
     "Quote Amount": "Pending",
     "Closing Date": "01/05/2027",
     "Stage": "In Progress",
