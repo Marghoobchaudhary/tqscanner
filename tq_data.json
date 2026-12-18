@@ -748,6 +748,17 @@
     "Submitted By": "Cary Cary"
   },
   {
+    "Seller Name": "12418BB ST LOUIS TRUST",
+    "Service Address": "12418 BIG BEND BLVD",
+    "Zip Code": "63122",
+    "Locator": "24O320920",
+    "Quote ID": "564728",
+    "Quote Amount": "$2738.14",
+    "Closing Date": "01/05/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
     "Seller Name": "MATHEWS LEGACY LLC",
     "Service Address": "9827 WINKLER DR",
     "Zip Code": "63136",
@@ -770,6 +781,17 @@
     "Submitted By": "Cary Cary"
   },
   {
+    "Seller Name": "BRITTANY AND RONALD MORRIS",
+    "Service Address": "200 RAYBURN AVE",
+    "Zip Code": "63127",
+    "Locator": "25M231818",
+    "Quote ID": "564725",
+    "Quote Amount": "$1352.42",
+    "Closing Date": "01/05/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
     "Seller Name": "SHAWN DEAL",
     "Service Address": "10525 LOTHIAN CIR",
     "Zip Code": "63137",
@@ -787,6 +809,28 @@
     "Locator": "15H220123",
     "Quote ID": "564723",
     "Quote Amount": "$77.89",
+    "Closing Date": "01/05/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "LEVI CALMESE",
+    "Service Address": "18 CYNTHIANA CT",
+    "Zip Code": "63031",
+    "Locator": "07L510635",
+    "Quote ID": "564722",
+    "Quote Amount": "$4549.75",
+    "Closing Date": "01/05/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "MICHAEL & MARIAN MORRIS",
+    "Service Address": "3715 BOBRING AVE",
+    "Zip Code": "63125",
+    "Locator": "27H630286",
+    "Quote ID": "564721",
+    "Quote Amount": "$4225.81",
     "Closing Date": "01/05/2027",
     "Stage": "Pending Close",
     "Submitted By": "Cary Cary"
@@ -825,6 +869,17 @@
     "Submitted By": "Cary Cary"
   },
   {
+    "Seller Name": "VIBRANT BLUE REALTY LLC",
+    "Service Address": "4160 FAIR AVE",
+    "Zip Code": "63115",
+    "Locator": "35750003800",
+    "Quote ID": "564716",
+    "Quote Amount": "$4029.97",
+    "Closing Date": "01/05/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
     "Seller Name": "KEITH L NELSON",
     "Service Address": "36 GREENDALE DR",
     "Zip Code": "63121",
@@ -832,6 +887,83 @@
     "Quote ID": "564541",
     "Quote Amount": "$323.17",
     "Closing Date": "01/05/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "LESLEY W SCHOEDINGER",
+    "Service Address": "6 BABLER LN",
+    "Zip Code": "63124",
+    "Locator": "20M230070",
+    "Quote ID": "564880",
+    "Quote Amount": "$220.83",
+    "Closing Date": "01/06/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "DIANE KUEHNER",
+    "Service Address": "3443 ST DONALD LN",
+    "Zip Code": "63074",
+    "Locator": "13L130627",
+    "Quote ID": "564879",
+    "Quote Amount": "$835.11",
+    "Closing Date": "01/06/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "ALISHA ASHFORD",
+    "Service Address": "909 DELAIRD DR",
+    "Zip Code": "63137",
+    "Locator": "12E130602",
+    "Quote ID": "564878",
+    "Quote Amount": "$737.74",
+    "Closing Date": "01/06/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "WALTER S HUNT",
+    "Service Address": "7041 MARLAC DR",
+    "Zip Code": "63042",
+    "Locator": "10J430098",
+    "Quote ID": "564874",
+    "Quote Amount": "$425.00",
+    "Closing Date": "01/06/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "OTIS ANDERSON",
+    "Service Address": "2209 KIPP CT",
+    "Zip Code": "63136",
+    "Locator": "10G340081",
+    "Quote ID": "564873",
+    "Quote Amount": "$814.88",
+    "Closing Date": "01/06/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "RICHARD AND LINDA HUCK",
+    "Service Address": "16243 FULLERTON MEADOWS DR",
+    "Zip Code": "63011",
+    "Locator": "23U421011",
+    "Quote ID": "564870",
+    "Quote Amount": "$1149.28",
+    "Closing Date": "01/06/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "CAMERINA HERNANDEZ",
+    "Service Address": "10572 HOBDAY AVE",
+    "Zip Code": "63074",
+    "Locator": "14M630134",
+    "Quote ID": "564869",
+    "Quote Amount": "$1281.49",
+    "Closing Date": "01/06/2027",
     "Stage": "Pending Close",
     "Submitted By": "Cary Cary"
   },
@@ -902,57 +1034,46 @@
     "Submitted By": "Cary Cary"
   },
   {
-    "Seller Name": "12418BB ST LOUIS TRUST",
-    "Service Address": "12418 BIG BEND BLVD",
-    "Zip Code": "63122",
-    "Locator": "24O320920",
-    "Quote ID": "564728",
-    "Quote Amount": "Pending",
-    "Closing Date": "01/05/2027",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "BRITTANY AND RONALD MORRIS",
-    "Service Address": "200 RAYBURN AVE",
-    "Zip Code": "63127",
-    "Locator": "25M231818",
-    "Quote ID": "564725",
-    "Quote Amount": "Pending",
-    "Closing Date": "01/05/2027",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "LEVI CALMESE",
-    "Service Address": "18 CYNTHIANA CT",
+    "Seller Name": "KATHRYN FLYNN",
+    "Service Address": "1540 YAQUI DR-63031",
     "Zip Code": "63031",
-    "Locator": "07L510635",
-    "Quote ID": "564722",
+    "Locator": "08L620669",
+    "Quote ID": "564877",
     "Quote Amount": "Pending",
-    "Closing Date": "01/05/2027",
+    "Closing Date": "01/06/2027",
     "Stage": "In Progress",
     "Submitted By": "Cary Cary"
   },
   {
-    "Seller Name": "MICHAEL & MARIAN MORRIS",
-    "Service Address": "3715 BOBRING AVE",
-    "Zip Code": "63125",
-    "Locator": "27H630286",
-    "Quote ID": "564721",
+    "Seller Name": "JIALANG TANG",
+    "Service Address": "1100 WEIDMAN RD",
+    "Zip Code": "63017",
+    "Locator": "20Q220055",
+    "Quote ID": "564876",
     "Quote Amount": "Pending",
-    "Closing Date": "01/05/2027",
+    "Closing Date": "01/06/2027",
     "Stage": "In Progress",
     "Submitted By": "Cary Cary"
   },
   {
-    "Seller Name": "VIBRANT BLUE REALTY LLC",
-    "Service Address": "4160 FAIR AVE",
-    "Zip Code": "63115",
-    "Locator": "35750003800",
-    "Quote ID": "564716",
+    "Seller Name": "DENISE OR JEROME JOHNSON",
+    "Service Address": "11858 NORTHPORT DR",
+    "Zip Code": "63033",
+    "Locator": "09H620281",
+    "Quote ID": "564872",
     "Quote Amount": "Pending",
-    "Closing Date": "01/05/2027",
+    "Closing Date": "01/06/2027",
+    "Stage": "In Progress",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "RICHARD SCHEPERS",
+    "Service Address": "11078 PATRINA CT",
+    "Zip Code": "63126",
+    "Locator": "27L330398",
+    "Quote ID": "564871",
+    "Quote Amount": "Pending",
+    "Closing Date": "01/06/2027",
     "Stage": "In Progress",
     "Submitted By": "Cary Cary"
   }
