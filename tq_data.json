@@ -1,247 +1,5 @@
 [
   {
-    "Seller Name": "L FERGUSON EQUITY INVESTMENTS",
-    "Service Address": "2960 CANFIELD DR",
-    "Zip Code": "63136",
-    "Locator": "12G140788",
-    "Quote ID": "562862",
-    "Quote Amount": "$1272.68",
-    "Closing Date": "12/20/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "L FERGUSON EQUITY INVESTMENTS",
-    "Service Address": "9371 CADDIEFIELD RD",
-    "Zip Code": "63136",
-    "Locator": "12G140788",
-    "Quote ID": "562861",
-    "Quote Amount": "$1079.63",
-    "Closing Date": "12/20/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "PLEASANT VIEW GARDENS LLC",
-    "Service Address": "2957 CADDIEFIELD RD",
-    "Zip Code": "63136",
-    "Locator": "12G140788",
-    "Quote ID": "562860",
-    "Quote Amount": "$0.00",
-    "Closing Date": "12/20/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "L FERGUSON EQUITY INVESTMENTS",
-    "Service Address": "2931 CADDIEFIELD RD",
-    "Zip Code": "63136",
-    "Locator": "12G140788",
-    "Quote ID": "562859",
-    "Quote Amount": "$2180.73",
-    "Closing Date": "12/20/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "L FERGUSON EQUITY INVESTMENTS",
-    "Service Address": "2928 CADDIEFIELD RD",
-    "Zip Code": "63136",
-    "Locator": "12G140788",
-    "Quote ID": "562858",
-    "Quote Amount": "$1909.03",
-    "Closing Date": "12/20/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "L FERGUSON EQUITY INVESTMENTS",
-    "Service Address": "2960 CANFIELD DR",
-    "Zip Code": "63136",
-    "Locator": "12G140788",
-    "Quote ID": "562857",
-    "Quote Amount": "$1272.68",
-    "Closing Date": "12/20/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "L FERGUSON EQUITY INVESTMENTS",
-    "Service Address": "2915 CADDIEFIELD RD",
-    "Zip Code": "63136",
-    "Locator": "12G140788",
-    "Quote ID": "562856",
-    "Quote Amount": "$608.63",
-    "Closing Date": "12/20/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "L FERGUSON EQUITY INVESTMENTS",
-    "Service Address": "9371 CADDIEFIELD RD",
-    "Zip Code": "63136",
-    "Locator": "12G140788",
-    "Quote ID": "562855",
-    "Quote Amount": "$1079.63",
-    "Closing Date": "12/20/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "PLEASANT VIEW GARDENS LLC",
-    "Service Address": "2957 CADDIEFIELD RD",
-    "Zip Code": "63136",
-    "Locator": "12G140788",
-    "Quote ID": "562854",
-    "Quote Amount": "$0.00",
-    "Closing Date": "12/20/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "L FERGUSON EQUITY INVESTMENTS",
-    "Service Address": "2912 CADDIEFIELD RD",
-    "Zip Code": "63136",
-    "Locator": "12G140788",
-    "Quote ID": "562853",
-    "Quote Amount": "$1129.68",
-    "Closing Date": "12/20/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "L FERGUSON EQUITY INVESTMENTS",
-    "Service Address": "2931 CADDIEFIELD RD",
-    "Zip Code": "63136",
-    "Locator": "12G140788",
-    "Quote ID": "562852",
-    "Quote Amount": "$2180.73",
-    "Closing Date": "12/20/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "L FERGUSON EQUITY INVESTMENTS",
-    "Service Address": "2907 CADDIEFIELD RD",
-    "Zip Code": "63136",
-    "Locator": "12G140788",
-    "Quote ID": "562851",
-    "Quote Amount": "$13255.02",
-    "Closing Date": "12/20/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "L FERGUSON EQUITY INVESTMENTS",
-    "Service Address": "2928 CADDIEFIELD RD",
-    "Zip Code": "63136",
-    "Locator": "12G140788",
-    "Quote ID": "562850",
-    "Quote Amount": "$1909.03",
-    "Closing Date": "12/20/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "L FERGUSON EQUITY INVESTMENTS",
-    "Service Address": "2915 CADDIEFIELD RD",
-    "Zip Code": "63136",
-    "Locator": "12G140788",
-    "Quote ID": "562849",
-    "Quote Amount": "$608.63",
-    "Closing Date": "12/20/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "L FERGUSON EQUITY INVESTMENTS",
-    "Service Address": "2912 CADDIEFIELD RD",
-    "Zip Code": "63136",
-    "Locator": "12G140788",
-    "Quote ID": "562848",
-    "Quote Amount": "$1129.68",
-    "Closing Date": "12/20/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "L FERGUSON EQUITY INVESTMENTS",
-    "Service Address": "2907 CADDIEFIELD RD",
-    "Zip Code": "63136",
-    "Locator": "12G140788",
-    "Quote ID": "562847",
-    "Quote Amount": "$13255.02",
-    "Closing Date": "12/20/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "NEDZAD UKEJNOVIC",
-    "Service Address": "4978 THOLOZAN AVE",
-    "Zip Code": "63109",
-    "Locator": "60310000900",
-    "Quote ID": "562845",
-    "Quote Amount": "$1168.56",
-    "Closing Date": "12/20/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "BRITTANY ARTIS",
-    "Service Address": "3863 LAFAYETTE AVE",
-    "Zip Code": "63110",
-    "Locator": "54370004100",
-    "Quote ID": "562844",
-    "Quote Amount": "$5804.39",
-    "Closing Date": "12/20/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "HUGH RYAN GARTH",
-    "Service Address": "408 LANCASHIRE RD",
-    "Zip Code": "63137",
-    "Locator": "11E621826",
-    "Quote ID": "562842",
-    "Quote Amount": "$106.70",
-    "Closing Date": "12/20/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "EDGAR JOHNSON",
-    "Service Address": "9407 ATWOOD DR",
-    "Zip Code": "63123",
-    "Locator": "26J520611",
-    "Quote ID": "562841",
-    "Quote Amount": "$385.09",
-    "Closing Date": "12/20/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "WILLIE J & PHYLLIS M KNIGHT",
-    "Service Address": "11709 LONG LEAF CIR",
-    "Zip Code": "63146",
-    "Locator": "16N440242",
-    "Quote ID": "562840",
-    "Quote Amount": "$5117.26",
-    "Closing Date": "12/20/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "STEVEN CALDWELL",
-    "Service Address": "3720 AVONDALE AVE",
-    "Zip Code": "63121",
-    "Locator": "15H341408",
-    "Quote ID": "562539",
-    "Quote Amount": "$2416.08",
-    "Closing Date": "12/20/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
     "Seller Name": "LAURA DOWNER",
     "Service Address": "9154 CHURCH RD",
     "Zip Code": "63137",
@@ -1188,6 +946,28 @@
     "Submitted By": "Cary Cary"
   },
   {
+    "Seller Name": "3M COMPANIES LLC",
+    "Service Address": "9010 DEVER DR",
+    "Zip Code": "63136",
+    "Locator": "12G120649",
+    "Quote ID": "565006",
+    "Quote Amount": "$417.61",
+    "Closing Date": "01/07/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "GREGORY T TRIPLETT",
+    "Service Address": "9007 RADIOM DR",
+    "Zip Code": "63123",
+    "Locator": "26J321522",
+    "Quote ID": "565003",
+    "Quote Amount": "$217.74",
+    "Closing Date": "01/07/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
     "Seller Name": "JEWEL D FORD",
     "Service Address": "1251 PURDUE AVE",
     "Zip Code": "63130",
@@ -1309,6 +1089,28 @@
     "Submitted By": "Cary Cary"
   },
   {
+    "Seller Name": "BRITTANY ARTIS",
+    "Service Address": "3863 LAFAYETTE AVE",
+    "Zip Code": "63110",
+    "Locator": "54370004100",
+    "Quote ID": "565002",
+    "Quote Amount": "Pending",
+    "Closing Date": "01/06/2027",
+    "Stage": "In Progress",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "TAMICA S JAMISON",
+    "Service Address": "2010 NORTH MARKET ST",
+    "Zip Code": "63106",
+    "Locator": "23310000800",
+    "Quote ID": "565001",
+    "Quote Amount": "Pending",
+    "Closing Date": "01/06/2027",
+    "Stage": "In Progress",
+    "Submitted By": "Cary Cary"
+  },
+  {
     "Seller Name": "KATHRYN FLYNN",
     "Service Address": "1540 YAQUI DR-63031",
     "Zip Code": "63031",
@@ -1316,6 +1118,28 @@
     "Quote ID": "564877",
     "Quote Amount": "Pending",
     "Closing Date": "01/06/2027",
+    "Stage": "In Progress",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "MICHAEL ET AL SANDERS",
+    "Service Address": "720 MILLSTONE DR",
+    "Zip Code": "63033",
+    "Locator": "08H240581",
+    "Quote ID": "565005",
+    "Quote Amount": "Pending",
+    "Closing Date": "01/07/2027",
+    "Stage": "In Progress",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "CORNEL ROBINSON",
+    "Service Address": "8320 HASTING CT",
+    "Zip Code": "63121",
+    "Locator": "13J640531",
+    "Quote ID": "565004",
+    "Quote Amount": "Pending",
+    "Closing Date": "01/07/2027",
     "Stage": "In Progress",
     "Submitted By": "Cary Cary"
   },
