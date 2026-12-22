@@ -858,6 +858,17 @@
     "Submitted By": "Cary Cary"
   },
   {
+    "Seller Name": "MICHAEL ET AL SANDERS",
+    "Service Address": "720 MILLSTONE DR",
+    "Zip Code": "63033",
+    "Locator": "08H240581",
+    "Quote ID": "565005",
+    "Quote Amount": "$5259.54",
+    "Closing Date": "01/07/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
     "Seller Name": "CORNEL ROBINSON",
     "Service Address": "8320 HASTING CT",
     "Zip Code": "63121",
@@ -924,12 +935,45 @@
     "Submitted By": "Cary Cary"
   },
   {
+    "Seller Name": "BENJAMIN J MERRELLS",
+    "Service Address": "1038 EXACTA CT",
+    "Zip Code": "63034",
+    "Locator": "05J620547",
+    "Quote ID": "565110",
+    "Quote Amount": "$1909.83",
+    "Closing Date": "01/10/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
     "Seller Name": "TARA HALL",
     "Service Address": "3815 THISTLEDOWN DR",
     "Zip Code": "63033",
     "Locator": "08H310288",
     "Quote ID": "565109",
     "Quote Amount": "$4287.78",
+    "Closing Date": "01/10/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "WILLIAM LOGAN",
+    "Service Address": "2576 DORWOOD DR",
+    "Zip Code": "63136",
+    "Locator": "12F130795",
+    "Quote ID": "565108",
+    "Quote Amount": "$1187.77",
+    "Closing Date": "01/10/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "TORONALD C LEE",
+    "Service Address": "3502 NEBRASKA AVE",
+    "Zip Code": "63118",
+    "Locator": "15740002100",
+    "Quote ID": "565105",
+    "Quote Amount": "$25614.86",
     "Closing Date": "01/10/2027",
     "Stage": "Pending Close",
     "Submitted By": "Cary Cary"
@@ -942,6 +986,28 @@
     "Quote ID": "565104",
     "Quote Amount": "$714.04",
     "Closing Date": "01/10/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "PABLO CASTRO",
+    "Service Address": "1412 MIDLAND BLVD",
+    "Zip Code": "63130",
+    "Locator": "17J441194",
+    "Quote ID": "565116",
+    "Quote Amount": "$1361.71",
+    "Closing Date": "01/11/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "MONIQUE HINTON",
+    "Service Address": "10025 LAKEMOOR DR",
+    "Zip Code": "63136",
+    "Locator": "11G140918",
+    "Quote ID": "565111",
+    "Quote Amount": "$2994.02",
+    "Closing Date": "01/11/2027",
     "Stage": "Pending Close",
     "Submitted By": "Cary Cary"
   },
@@ -974,6 +1040,17 @@
     "Locator": "05J130794",
     "Quote ID": "565113",
     "Quote Amount": "$2602.75",
+    "Closing Date": "01/12/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "SANDERS WRIGHT",
+    "Service Address": "3436 TENNESSEE AVE",
+    "Zip Code": "63118",
+    "Locator": "15860000800",
+    "Quote ID": "565101",
+    "Quote Amount": "$3184.03",
     "Closing Date": "01/12/2027",
     "Stage": "Pending Close",
     "Submitted By": "Cary Cary"
@@ -1067,39 +1144,6 @@
     "Submitted By": "Cary Cary"
   },
   {
-    "Seller Name": "MICHAEL ET AL SANDERS",
-    "Service Address": "720 MILLSTONE DR",
-    "Zip Code": "63033",
-    "Locator": "08H240581",
-    "Quote ID": "565005",
-    "Quote Amount": "Pending",
-    "Closing Date": "01/07/2027",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "BENJAMIN J MERRELLS",
-    "Service Address": "1038 EXACTA CT",
-    "Zip Code": "63034",
-    "Locator": "05J620547",
-    "Quote ID": "565110",
-    "Quote Amount": "Pending",
-    "Closing Date": "01/10/2027",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "WILLIAM LOGAN",
-    "Service Address": "2576 DORWOOD DR",
-    "Zip Code": "63136",
-    "Locator": "12F130795",
-    "Quote ID": "565108",
-    "Quote Amount": "Pending",
-    "Closing Date": "01/10/2027",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
     "Seller Name": "TYRONE MITCHELL",
     "Service Address": "9013 MIDLAND BLVD",
     "Zip Code": "63114",
@@ -1107,39 +1151,6 @@
     "Quote ID": "565107",
     "Quote Amount": "Pending",
     "Closing Date": "01/10/2027",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "TORONALD C LEE",
-    "Service Address": "3502 NEBRASKA AVE",
-    "Zip Code": "63118",
-    "Locator": "15740002100",
-    "Quote ID": "565105",
-    "Quote Amount": "Pending",
-    "Closing Date": "01/10/2027",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "PABLO CASTRO",
-    "Service Address": "1412 MIDLAND BLVD",
-    "Zip Code": "63130",
-    "Locator": "17J441194",
-    "Quote ID": "565116",
-    "Quote Amount": "Pending",
-    "Closing Date": "01/11/2027",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "MONIQUE HINTON",
-    "Service Address": "10025 LAKEMOOR DR",
-    "Zip Code": "63136",
-    "Locator": "11G140918",
-    "Quote ID": "565111",
-    "Quote Amount": "Pending",
-    "Closing Date": "01/11/2027",
     "Stage": "In Progress",
     "Submitted By": "Cary Cary"
   },
@@ -1160,17 +1171,6 @@
     "Zip Code": "63129",
     "Locator": "35J430815",
     "Quote ID": "565112",
-    "Quote Amount": "Pending",
-    "Closing Date": "01/12/2027",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "SANDERS WRIGHT",
-    "Service Address": "3436 TENNESSEE AVE",
-    "Zip Code": "63118",
-    "Locator": "15860000800",
-    "Quote ID": "565101",
     "Quote Amount": "Pending",
     "Closing Date": "01/12/2027",
     "Stage": "In Progress",
