@@ -1463,6 +1463,17 @@
     "Submitted By": "Cary Cary"
   },
   {
+    "Seller Name": "URSULA L FONTAINE",
+    "Service Address": "5965 ARSENAL ST",
+    "Zip Code": "63139",
+    "Locator": "59880001600",
+    "Quote ID": "565236",
+    "Quote Amount": "$18340.40",
+    "Closing Date": "01/13/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
     "Seller Name": "KEITH D BARBERO",
     "Service Address": "3635 BRADSTONE DR",
     "Zip Code": "63033",
@@ -1474,6 +1485,17 @@
     "Submitted By": "Cary Cary"
   },
   {
+    "Seller Name": "JD SFR 2021 LLC",
+    "Service Address": "315 TESTON DR",
+    "Zip Code": "63135",
+    "Locator": "11H140744",
+    "Quote ID": "565357",
+    "Quote Amount": "$115.81",
+    "Closing Date": "01/14/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
     "Seller Name": "JEREMY BOEHRINGER",
     "Service Address": "105 SALLY DR-63031",
     "Zip Code": "63031",
@@ -1481,6 +1503,17 @@
     "Quote ID": "564903",
     "Quote Amount": "$3255.84",
     "Closing Date": "01/14/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "ROYALTY ENTERPRISES LLC",
+    "Service Address": "3719 KOSSUTH AVE",
+    "Zip Code": "63107",
+    "Locator": "19290003150",
+    "Quote ID": "565106",
+    "Quote Amount": "$11368.98",
+    "Closing Date": "01/19/2027",
     "Stage": "Pending Close",
     "Submitted By": "Cary Cary"
   },
@@ -1551,24 +1584,46 @@
     "Submitted By": "Cary Cary"
   },
   {
-    "Seller Name": "URSULA L FONTAINE",
-    "Service Address": "5965 ARSENAL ST",
-    "Zip Code": "63139",
-    "Locator": "59880001600",
-    "Quote ID": "565236",
+    "Seller Name": "AUNDREA WALKER",
+    "Service Address": "1222 HALEY AVE-63121",
+    "Zip Code": "63121",
+    "Locator": "13H420967",
+    "Quote ID": "565360",
     "Quote Amount": "Pending",
-    "Closing Date": "01/13/2027",
+    "Closing Date": "01/14/2027",
     "Stage": "In Progress",
     "Submitted By": "Cary Cary"
   },
   {
-    "Seller Name": "ROYALTY ENTERPRISES LLC",
-    "Service Address": "3719 KOSSUTH AVE",
-    "Zip Code": "63107",
-    "Locator": "19290003150",
-    "Quote ID": "565106",
+    "Seller Name": "JD SFR 2021 LLC",
+    "Service Address": "8914 SCOTTDALE AVE",
+    "Zip Code": "63136",
+    "Locator": "12G210362",
+    "Quote ID": "565359",
     "Quote Amount": "Pending",
-    "Closing Date": "01/19/2027",
+    "Closing Date": "01/14/2027",
+    "Stage": "In Progress",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "JD SFR 2021 LLC",
+    "Service Address": "1232 WELEBA AVE",
+    "Zip Code": "63121",
+    "Locator": "13H420958",
+    "Quote ID": "565358",
+    "Quote Amount": "Pending",
+    "Closing Date": "01/14/2027",
+    "Stage": "In Progress",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "RONALD DARDEN",
+    "Service Address": "2812 TEXAS AVE",
+    "Zip Code": "63118",
+    "Locator": "14210002200",
+    "Quote ID": "565356",
+    "Quote Amount": "Pending",
+    "Closing Date": "01/22/2027",
     "Stage": "In Progress",
     "Submitted By": "Cary Cary"
   }
