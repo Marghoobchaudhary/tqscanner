@@ -1551,6 +1551,17 @@
     "Submitted By": "Cary Cary"
   },
   {
+    "Seller Name": "RONALD DARDEN",
+    "Service Address": "2812 TEXAS AVE",
+    "Zip Code": "63118",
+    "Locator": "14210002200",
+    "Quote ID": "565356",
+    "Quote Amount": "$0.00",
+    "Closing Date": "01/22/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
     "Seller Name": "MATTHEW & VANESSA ISAACS",
     "Service Address": "1395 ST FRANCOIS ST",
     "Zip Code": "63033",
@@ -1613,17 +1624,6 @@
     "Quote ID": "565358",
     "Quote Amount": "Pending",
     "Closing Date": "01/14/2027",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "RONALD DARDEN",
-    "Service Address": "2812 TEXAS AVE",
-    "Zip Code": "63118",
-    "Locator": "14210002200",
-    "Quote ID": "565356",
-    "Quote Amount": "Pending",
-    "Closing Date": "01/22/2027",
     "Stage": "In Progress",
     "Submitted By": "Cary Cary"
   }
