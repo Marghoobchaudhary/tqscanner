@@ -275,6 +275,17 @@
     "Submitted By": "Cary Cary"
   },
   {
+    "Seller Name": "KEVIN TONER",
+    "Service Address": "9817 DENNIS DR",
+    "Zip Code": "63136",
+    "Locator": "11G120815",
+    "Quote ID": "565403",
+    "Quote Amount": "$104.11",
+    "Closing Date": "01/04/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
     "Seller Name": "JARVIS MCMILLER",
     "Service Address": "11352 ASPEN WOODS DR",
     "Zip Code": "63138",
@@ -1591,6 +1602,17 @@
     "Quote ID": "531267",
     "Quote Amount": "Pending",
     "Closing Date": "02/24/2026",
+    "Stage": "In Progress",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "DAVID R ET AL R GALE",
+    "Service Address": "371 PALERMO DR",
+    "Zip Code": "63021",
+    "Locator": "24R510151",
+    "Quote ID": "565404",
+    "Quote Amount": "Pending",
+    "Closing Date": "01/04/2027",
     "Stage": "In Progress",
     "Submitted By": "Cary Cary"
   },
