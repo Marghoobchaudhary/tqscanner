@@ -1,126 +1,5 @@
 [
   {
-    "Seller Name": "BRANDONVIEW LLC",
-    "Service Address": "1014 LOCUST ST",
-    "Zip Code": "63101",
-    "Locator": "02800000150",
-    "Quote ID": "563747",
-    "Quote Amount": "$6156.06",
-    "Closing Date": "12/27/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "QLM ENTERPRISES LLC",
-    "Service Address": "1237 FARGO DR",
-    "Zip Code": "63135",
-    "Locator": "12H641132",
-    "Quote ID": "563745",
-    "Quote Amount": "$0.00",
-    "Closing Date": "12/27/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "QLM ENTERPRISE LLC",
-    "Service Address": "3204 GARY DR",
-    "Zip Code": "63121",
-    "Locator": "15H330123",
-    "Quote ID": "563744",
-    "Quote Amount": "$1233.26",
-    "Closing Date": "12/27/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "AHMAD INVESTMENTS INC",
-    "Service Address": "9827 LEWIS AND CLARK BLVD",
-    "Zip Code": "63136",
-    "Locator": "11F220060",
-    "Quote ID": "563743",
-    "Quote Amount": "$1473.08",
-    "Closing Date": "12/27/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "JIMMIE BILLINGSLEY",
-    "Service Address": "4236 19TH ST",
-    "Zip Code": "63107",
-    "Locator": "24380500160",
-    "Quote ID": "563878",
-    "Quote Amount": "$13099.62",
-    "Closing Date": "12/28/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "HASSAN LLC",
-    "Service Address": "4235 ATHLONE AVE",
-    "Zip Code": "63115",
-    "Locator": "35690004200",
-    "Quote ID": "563877",
-    "Quote Amount": "$2489.50",
-    "Closing Date": "12/28/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "BLUE ROCK CAPITAL HOLDINGS LLC",
-    "Service Address": "3912 BATES ST-63116",
-    "Zip Code": "63116",
-    "Locator": "62780000500",
-    "Quote ID": "563876",
-    "Quote Amount": "$957.12",
-    "Closing Date": "12/28/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "NO OPTIONS ACQUSITIONS LLC",
-    "Service Address": "5707 MAPLE AVE",
-    "Zip Code": "63112",
-    "Locator": "48650003700",
-    "Quote ID": "563875",
-    "Quote Amount": "$2614.44",
-    "Closing Date": "12/28/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "JOSE MANUEL ROMO",
-    "Service Address": "9515 ECHO LN",
-    "Zip Code": "63114",
-    "Locator": "15L311291",
-    "Quote ID": "563874",
-    "Quote Amount": "$859.85",
-    "Closing Date": "12/28/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "SCOTT KING",
-    "Service Address": "3240 SIMS AVE",
-    "Zip Code": "63074",
-    "Locator": "14L530475",
-    "Quote ID": "563873",
-    "Quote Amount": "$393.14",
-    "Closing Date": "12/28/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "MICHMAG DELIVERY SERVICES LLC",
-    "Service Address": "3147 CHEROKEE ST",
-    "Zip Code": "63118",
-    "Locator": "15020003707",
-    "Quote ID": "563746",
-    "Quote Amount": "$8017.56",
-    "Closing Date": "12/28/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
     "Seller Name": "JOHN S FRAZER",
     "Service Address": "15 GANDY DR",
     "Zip Code": "63146",
@@ -748,17 +627,6 @@
     "Submitted By": "Cary Cary"
   },
   {
-    "Seller Name": "ALISHA ASHFORD",
-    "Service Address": "909 DELAIRD DR",
-    "Zip Code": "63137",
-    "Locator": "12E130602",
-    "Quote ID": "564878",
-    "Quote Amount": "$737.74",
-    "Closing Date": "01/06/2027",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
     "Seller Name": "KATHRYN FLYNN",
     "Service Address": "1540 YAQUI DR-63031",
     "Zip Code": "63031",
@@ -1287,6 +1155,28 @@
     "Submitted By": "Cary Cary"
   },
   {
+    "Seller Name": "PATRICIA HYSHAW",
+    "Service Address": "5760 LILIAN AVE",
+    "Zip Code": "63120",
+    "Locator": "53910100200",
+    "Quote ID": "565412",
+    "Quote Amount": "$0.00",
+    "Closing Date": "01/13/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "KENNETH LUNSFORD",
+    "Service Address": "5865 CATES AVE",
+    "Zip Code": "63112",
+    "Locator": "38610002300",
+    "Quote ID": "565411",
+    "Quote Amount": "$4288.39",
+    "Closing Date": "01/13/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
     "Seller Name": "DENISE C LEACH",
     "Service Address": "7023 HUNTER AVE",
     "Zip Code": "63121",
@@ -1496,6 +1386,17 @@
     "Submitted By": "Cary Cary"
   },
   {
+    "Seller Name": "AUNDREA WALKER",
+    "Service Address": "1222 HALEY AVE-63121",
+    "Zip Code": "63121",
+    "Locator": "13H420967",
+    "Quote ID": "565360",
+    "Quote Amount": "$8215.68",
+    "Closing Date": "01/14/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
     "Seller Name": "JD SFR 2021 LLC",
     "Service Address": "315 TESTON DR",
     "Zip Code": "63135",
@@ -1624,39 +1525,6 @@
     "Quote ID": "565423",
     "Quote Amount": "Pending",
     "Closing Date": "01/13/2027",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "PATRICIA HYSHAW",
-    "Service Address": "5760 LILIAN AVE",
-    "Zip Code": "63120",
-    "Locator": "53910100200",
-    "Quote ID": "565412",
-    "Quote Amount": "Pending",
-    "Closing Date": "01/13/2027",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "KENNETH LUNSFORD",
-    "Service Address": "5865 CATES AVE",
-    "Zip Code": "63112",
-    "Locator": "38610002300",
-    "Quote ID": "565411",
-    "Quote Amount": "Pending",
-    "Closing Date": "01/13/2027",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "AUNDREA WALKER",
-    "Service Address": "1222 HALEY AVE-63121",
-    "Zip Code": "63121",
-    "Locator": "13H420967",
-    "Quote ID": "565360",
-    "Quote Amount": "Pending",
-    "Closing Date": "01/14/2027",
     "Stage": "In Progress",
     "Submitted By": "Cary Cary"
   },
