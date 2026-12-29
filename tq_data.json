@@ -1,60 +1,5 @@
 [
   {
-    "Seller Name": "JOHN S FRAZER",
-    "Service Address": "15 GANDY DR",
-    "Zip Code": "63146",
-    "Locator": "16N540342",
-    "Quote ID": "564718",
-    "Quote Amount": "$126.90",
-    "Closing Date": "12/29/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "EXTEND HOLDINGS LLC",
-    "Service Address": "756 S 4TH ST",
-    "Zip Code": "63102",
-    "Locator": "00760000350",
-    "Quote ID": "564029",
-    "Quote Amount": "$943.39",
-    "Closing Date": "12/29/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "PATRICIA EVERSON",
-    "Service Address": "3 COUNTRY CLUB CT",
-    "Zip Code": "63033",
-    "Locator": "07G420079",
-    "Quote ID": "564027",
-    "Quote Amount": "$362.59",
-    "Closing Date": "12/29/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "STEPHEN TEPATTI",
-    "Service Address": "1370 CENTRAL PKY",
-    "Zip Code": "63031",
-    "Locator": "06K341246",
-    "Quote ID": "564026",
-    "Quote Amount": "$541.06",
-    "Closing Date": "12/29/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "JORIE JONES PRATHER",
-    "Service Address": "1165 ENGLISH SADDLE RD",
-    "Zip Code": "63034",
-    "Locator": "04J320466",
-    "Quote ID": "564020",
-    "Quote Amount": "$1333.10",
-    "Closing Date": "12/29/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
     "Seller Name": "DIANE M PERRY",
     "Service Address": "1290 PURCELL AVE",
     "Zip Code": "63133",
@@ -1420,6 +1365,17 @@
   },
   {
     "Seller Name": "JD SFR 2021 LLC",
+    "Service Address": "8914 SCOTTDALE AVE",
+    "Zip Code": "63136",
+    "Locator": "12G210362",
+    "Quote ID": "565359",
+    "Quote Amount": "$15442.49",
+    "Closing Date": "01/14/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "JD SFR 2021 LLC",
     "Service Address": "1232 WELEBA AVE",
     "Zip Code": "63121",
     "Locator": "13H420958",
@@ -1507,6 +1463,39 @@
     "Submitted By": "Cary Cary"
   },
   {
+    "Seller Name": "WILSHIRE 96",
+    "Service Address": "5927 HELEN AVE",
+    "Zip Code": "63134",
+    "Locator": "11K321312",
+    "Quote ID": "565575",
+    "Quote Amount": "$1496.59",
+    "Closing Date": "01/18/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "JOHN DAVIS",
+    "Service Address": "12817 FOX HAVEN DR",
+    "Zip Code": "63033",
+    "Locator": "07F640135",
+    "Quote ID": "565564",
+    "Quote Amount": "$2128.98",
+    "Closing Date": "01/18/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "705 OLIVE LLC",
+    "Service Address": "701 OLIVE ST",
+    "Zip Code": "63101",
+    "Locator": "01810000700",
+    "Quote ID": "565563",
+    "Quote Amount": "$10656.70",
+    "Closing Date": "01/18/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
     "Seller Name": "705 OLIVE LLC",
     "Service Address": "710 LOCUST ST",
     "Zip Code": "63101",
@@ -1535,6 +1524,17 @@
     "Locator": "11F220390",
     "Quote ID": "565567",
     "Quote Amount": "$206.85",
+    "Closing Date": "01/19/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "TERRY GEAR",
+    "Service Address": "11078 WORCHESTER DR",
+    "Zip Code": "63136",
+    "Locator": "09F110432",
+    "Quote ID": "565565",
+    "Quote Amount": "$8929.89",
     "Closing Date": "01/19/2027",
     "Stage": "Pending Close",
     "Submitted By": "Cary Cary"
@@ -1595,6 +1595,28 @@
     "Submitted By": "Cary Cary"
   },
   {
+    "Seller Name": "TYRONE TROTTER",
+    "Service Address": "5934 RIDGE AVE",
+    "Zip Code": "63112",
+    "Locator": "38350501600",
+    "Quote ID": "565572",
+    "Quote Amount": "$5515.46",
+    "Closing Date": "01/26/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "HOPS MO 2 LLC",
+    "Service Address": "5460 N KINGSHIGHWAY BLVD",
+    "Zip Code": "63115",
+    "Locator": "54930001500",
+    "Quote ID": "565573",
+    "Quote Amount": "$21710.69",
+    "Closing Date": "01/27/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
     "Seller Name": "APRIL WILLIAMS",
     "Service Address": "3851 RIVERSIDE POINT DR",
     "Zip Code": "63034",
@@ -1639,17 +1661,6 @@
     "Submitted By": "Cary Cary"
   },
   {
-    "Seller Name": "JD SFR 2021 LLC",
-    "Service Address": "8914 SCOTTDALE AVE",
-    "Zip Code": "63136",
-    "Locator": "12G210362",
-    "Quote ID": "565359",
-    "Quote Amount": "Pending",
-    "Closing Date": "01/14/2027",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
     "Seller Name": "MAZAL IN ST LOUIS LLC",
     "Service Address": "7319 BURRWOOD DR",
     "Zip Code": "63121",
@@ -1661,35 +1672,13 @@
     "Submitted By": "Cary Cary"
   },
   {
-    "Seller Name": "JOHN DAVIS",
-    "Service Address": "12817 FOX HAVEN DR",
-    "Zip Code": "63033",
-    "Locator": "07F640135",
-    "Quote ID": "565564",
+    "Seller Name": "HOPS MO 1 LLC",
+    "Service Address": "5433 PAGE BLVD",
+    "Zip Code": "63112",
+    "Locator": "38010401900",
+    "Quote ID": "565574",
     "Quote Amount": "Pending",
-    "Closing Date": "01/18/2027",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "705 OLIVE LLC",
-    "Service Address": "701 OLIVE ST",
-    "Zip Code": "63101",
-    "Locator": "01810000700",
-    "Quote ID": "565563",
-    "Quote Amount": "Pending",
-    "Closing Date": "01/18/2027",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "TERRY GEAR",
-    "Service Address": "11078 WORCHESTER DR",
-    "Zip Code": "63136",
-    "Locator": "09F110432",
-    "Quote ID": "565565",
-    "Quote Amount": "Pending",
-    "Closing Date": "01/19/2027",
+    "Closing Date": "01/27/2027",
     "Stage": "In Progress",
     "Submitted By": "Cary Cary"
   },
