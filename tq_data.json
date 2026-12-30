@@ -1452,6 +1452,17 @@
     "Submitted By": "Cary Cary"
   },
   {
+    "Seller Name": "DAVID & CASSANDRA JOHNSTON",
+    "Service Address": "3413 FEE FEE RD",
+    "Zip Code": "63044",
+    "Locator": "13M430928",
+    "Quote ID": "565720",
+    "Quote Amount": "$2290.25",
+    "Closing Date": "01/18/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
     "Seller Name": "ALBERT MAMAKHOV",
     "Service Address": "437 ROOSEVELT WOODS CT",
     "Zip Code": "63026",
@@ -1480,6 +1491,17 @@
     "Locator": "11E620274",
     "Quote ID": "565717",
     "Quote Amount": "$1709.05",
+    "Closing Date": "01/18/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "DARMETRIA FRANKS",
+    "Service Address": "6695 LESLI MARI CT",
+    "Zip Code": "63033",
+    "Locator": "07F540907",
+    "Quote ID": "565716",
+    "Quote Amount": "$4208.50",
     "Closing Date": "01/18/2027",
     "Stage": "Pending Close",
     "Submitted By": "Cary Cary"
@@ -1551,6 +1573,17 @@
     "Submitted By": "Cary Cary"
   },
   {
+    "Seller Name": "BRIAN WEINZERL",
+    "Service Address": "3277 MARSHALL AVE",
+    "Zip Code": "63114",
+    "Locator": "14K510269",
+    "Quote ID": "565713",
+    "Quote Amount": "$3470.86",
+    "Closing Date": "01/19/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
     "Seller Name": "LEVI JOHNSON",
     "Service Address": "10255 PANNELL DR",
     "Zip Code": "63136",
@@ -1584,6 +1617,17 @@
     "Submitted By": "Cary Cary"
   },
   {
+    "Seller Name": "SHARMEL PROPERTIES INC",
+    "Service Address": "3424 HARTFORD ST",
+    "Zip Code": "63118",
+    "Locator": "14640001200",
+    "Quote ID": "565676",
+    "Quote Amount": "$19037.98",
+    "Closing Date": "01/19/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
     "Seller Name": "BRICKYARD PRESERVATION LLC",
     "Service Address": "5839 MIMIKA AVE",
     "Zip Code": "63147",
@@ -1612,6 +1656,17 @@
     "Locator": "26030001800",
     "Quote ID": "565653",
     "Quote Amount": "$4769.29",
+    "Closing Date": "01/19/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "STZPZ HOLDINGS LLC",
+    "Service Address": "315 LOOKOUT DR",
+    "Zip Code": "63137",
+    "Locator": "57070000300",
+    "Quote ID": "565644",
+    "Quote Amount": "$5375.82",
     "Closing Date": "01/19/2027",
     "Stage": "Pending Close",
     "Submitted By": "Cary Cary"
@@ -1760,6 +1815,17 @@
     "Submitted By": "Cary Cary"
   },
   {
+    "Seller Name": "AL BARTLETT",
+    "Service Address": "4137 E KOSSUTH AVE",
+    "Zip Code": "63115",
+    "Locator": "44290004700",
+    "Quote ID": "565664",
+    "Quote Amount": "$5260.85",
+    "Closing Date": "01/20/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
     "Seller Name": "JENNIFER LITTLES",
     "Service Address": "4372 ENRIGHT AVE",
     "Zip Code": "63108",
@@ -1793,6 +1859,39 @@
     "Submitted By": "Cary Cary"
   },
   {
+    "Seller Name": "JD SFR 2021 L L C",
+    "Service Address": "620 MADISON LN",
+    "Zip Code": "63031",
+    "Locator": "07J440116",
+    "Quote ID": "565703",
+    "Quote Amount": "$130.68",
+    "Closing Date": "01/24/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "JD SFR 2016 DE LLC",
+    "Service Address": "1946 HUNGERFORD DR",
+    "Zip Code": "63031",
+    "Locator": "06K630887",
+    "Quote ID": "565702",
+    "Quote Amount": "$4719.53",
+    "Closing Date": "01/25/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "JD SFR 2016 DE LLC",
+    "Service Address": "870 SADDLE DR",
+    "Zip Code": "63033",
+    "Locator": "08H240718",
+    "Quote ID": "565701",
+    "Quote Amount": "$2452.16",
+    "Closing Date": "01/26/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
     "Seller Name": "TYRONE TROTTER",
     "Service Address": "5934 RIDGE AVE",
     "Zip Code": "63112",
@@ -1800,6 +1899,17 @@
     "Quote ID": "565572",
     "Quote Amount": "$5515.46",
     "Closing Date": "01/26/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "CAROLYN CALENDAR",
+    "Service Address": "77 JOST VILLA DR",
+    "Zip Code": "63034",
+    "Locator": "06J640601",
+    "Quote ID": "565699",
+    "Quote Amount": "$2205.72",
+    "Closing Date": "01/27/2027",
     "Stage": "Pending Close",
     "Submitted By": "Cary Cary"
   },
@@ -1888,116 +1998,6 @@
     "Quote ID": "565419",
     "Quote Amount": "Pending",
     "Closing Date": "01/15/2027",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "DAVID & CASSANDRA JOHNSTON",
-    "Service Address": "3413 FEE FEE RD",
-    "Zip Code": "63044",
-    "Locator": "13M430928",
-    "Quote ID": "565720",
-    "Quote Amount": "Pending",
-    "Closing Date": "01/18/2027",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "DARMETRIA FRANKS",
-    "Service Address": "6695 LESLI MARI CT",
-    "Zip Code": "63033",
-    "Locator": "07F540907",
-    "Quote ID": "565716",
-    "Quote Amount": "Pending",
-    "Closing Date": "01/18/2027",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "BRIAN WEINZERL",
-    "Service Address": "3277 MARSHALL AVE",
-    "Zip Code": "63114",
-    "Locator": "14K510269",
-    "Quote ID": "565713",
-    "Quote Amount": "Pending",
-    "Closing Date": "01/19/2027",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "SHARMEL PROPERTIES INC",
-    "Service Address": "3424 HARTFORD ST",
-    "Zip Code": "63118",
-    "Locator": "14640001200",
-    "Quote ID": "565676",
-    "Quote Amount": "Pending",
-    "Closing Date": "01/19/2027",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "STZPZ HOLDINGS LLC",
-    "Service Address": "315 LOOKOUT DR",
-    "Zip Code": "63137",
-    "Locator": "57070000300",
-    "Quote ID": "565644",
-    "Quote Amount": "Pending",
-    "Closing Date": "01/19/2027",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "AL BARTLETT",
-    "Service Address": "4137 E KOSSUTH AVE",
-    "Zip Code": "63115",
-    "Locator": "44290004700",
-    "Quote ID": "565664",
-    "Quote Amount": "Pending",
-    "Closing Date": "01/20/2027",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "JD SFR 2021 L L C",
-    "Service Address": "620 MADISON LN",
-    "Zip Code": "63031",
-    "Locator": "07J440116",
-    "Quote ID": "565703",
-    "Quote Amount": "Pending",
-    "Closing Date": "01/24/2027",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "JD SFR 2016 DE LLC",
-    "Service Address": "1946 HUNGERFORD DR",
-    "Zip Code": "63031",
-    "Locator": "06K630887",
-    "Quote ID": "565702",
-    "Quote Amount": "Pending",
-    "Closing Date": "01/25/2027",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "JD SFR 2016 DE LLC",
-    "Service Address": "870 SADDLE DR",
-    "Zip Code": "63033",
-    "Locator": "08H240718",
-    "Quote ID": "565701",
-    "Quote Amount": "Pending",
-    "Closing Date": "01/26/2027",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "CAROLYN CALENDAR",
-    "Service Address": "77 JOST VILLA DR",
-    "Zip Code": "63034",
-    "Locator": "06J640601",
-    "Quote ID": "565699",
-    "Quote Amount": "Pending",
-    "Closing Date": "01/27/2027",
     "Stage": "In Progress",
     "Submitted By": "Cary Cary"
   },
