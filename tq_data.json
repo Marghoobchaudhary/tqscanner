@@ -1,16 +1,5 @@
 [
   {
-    "Seller Name": "DIANE M PERRY",
-    "Service Address": "1290 PURCELL AVE",
-    "Zip Code": "63133",
-    "Locator": "17J641228",
-    "Quote ID": "564122",
-    "Quote Amount": "$3241.71",
-    "Closing Date": "12/30/2026",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
     "Seller Name": "ROI TURNKEY PROPERTIES LLC",
     "Service Address": "3540 GILES AVE",
     "Zip Code": "63116",
@@ -1463,6 +1452,39 @@
     "Submitted By": "Cary Cary"
   },
   {
+    "Seller Name": "ALBERT MAMAKHOV",
+    "Service Address": "437 ROOSEVELT WOODS CT",
+    "Zip Code": "63026",
+    "Locator": "29P330231",
+    "Quote ID": "565719",
+    "Quote Amount": "$254.40",
+    "Closing Date": "01/18/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "MARK SCHROEDER",
+    "Service Address": "8510 STEVE AVE-63042",
+    "Zip Code": "63042",
+    "Locator": "10J410177",
+    "Quote ID": "565718",
+    "Quote Amount": "$564.75",
+    "Closing Date": "01/18/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "APOGEE REALTY SOLUTIONS LLC",
+    "Service Address": "404 CRAWFORD RD",
+    "Zip Code": "63137",
+    "Locator": "11E620274",
+    "Quote ID": "565717",
+    "Quote Amount": "$1709.05",
+    "Closing Date": "01/18/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
     "Seller Name": "WILSHIRE 96",
     "Service Address": "5927 HELEN AVE",
     "Zip Code": "63134",
@@ -1529,6 +1551,17 @@
     "Submitted By": "Cary Cary"
   },
   {
+    "Seller Name": "LEVI JOHNSON",
+    "Service Address": "10255 PANNELL DR",
+    "Zip Code": "63136",
+    "Locator": "11F431435",
+    "Quote ID": "565712",
+    "Quote Amount": "$2520.88",
+    "Closing Date": "01/19/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
     "Seller Name": "CRYSTAL GORDON",
     "Service Address": "2501 SEASCAPE CT",
     "Zip Code": "63031",
@@ -1568,6 +1601,17 @@
     "Locator": "43321101400",
     "Quote ID": "565671",
     "Quote Amount": "$0.00",
+    "Closing Date": "01/19/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "SHERWIN HUNLEY",
+    "Service Address": "2730 OSAGE ST-63118",
+    "Zip Code": "63118",
+    "Locator": "26030001800",
+    "Quote ID": "565653",
+    "Quote Amount": "$4769.29",
     "Closing Date": "01/19/2027",
     "Stage": "Pending Close",
     "Submitted By": "Cary Cary"
@@ -1689,6 +1733,17 @@
     "Locator": "11F530646",
     "Quote ID": "565706",
     "Quote Amount": "$451.50",
+    "Closing Date": "01/20/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "JOSEPH BOCHANTIN",
+    "Service Address": "4506 GRASSO AVE",
+    "Zip Code": "63123",
+    "Locator": "25H220591",
+    "Quote ID": "565705",
+    "Quote Amount": "$1500.13",
     "Closing Date": "01/20/2027",
     "Stage": "Pending Close",
     "Submitted By": "Cary Cary"
@@ -1837,22 +1892,33 @@
     "Submitted By": "Cary Cary"
   },
   {
+    "Seller Name": "DAVID & CASSANDRA JOHNSTON",
+    "Service Address": "3413 FEE FEE RD",
+    "Zip Code": "63044",
+    "Locator": "13M430928",
+    "Quote ID": "565720",
+    "Quote Amount": "Pending",
+    "Closing Date": "01/18/2027",
+    "Stage": "In Progress",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "DARMETRIA FRANKS",
+    "Service Address": "6695 LESLI MARI CT",
+    "Zip Code": "63033",
+    "Locator": "07F540907",
+    "Quote ID": "565716",
+    "Quote Amount": "Pending",
+    "Closing Date": "01/18/2027",
+    "Stage": "In Progress",
+    "Submitted By": "Cary Cary"
+  },
+  {
     "Seller Name": "BRIAN WEINZERL",
     "Service Address": "3277 MARSHALL AVE",
     "Zip Code": "63114",
     "Locator": "14K510269",
     "Quote ID": "565713",
-    "Quote Amount": "Pending",
-    "Closing Date": "01/19/2027",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "LEVI JOHNSON",
-    "Service Address": "10255 PANNELL DR",
-    "Zip Code": "63136",
-    "Locator": "11F431435",
-    "Quote ID": "565712",
     "Quote Amount": "Pending",
     "Closing Date": "01/19/2027",
     "Stage": "In Progress",
@@ -1870,17 +1936,6 @@
     "Submitted By": "Cary Cary"
   },
   {
-    "Seller Name": "SHERWIN HUNLEY",
-    "Service Address": "2730 OSAGE ST-63118",
-    "Zip Code": "63118",
-    "Locator": "26030001800",
-    "Quote ID": "565653",
-    "Quote Amount": "Pending",
-    "Closing Date": "01/19/2027",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
     "Seller Name": "STZPZ HOLDINGS LLC",
     "Service Address": "315 LOOKOUT DR",
     "Zip Code": "63137",
@@ -1888,17 +1943,6 @@
     "Quote ID": "565644",
     "Quote Amount": "Pending",
     "Closing Date": "01/19/2027",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "JOSEPH BOCHANTIN",
-    "Service Address": "4506 GRASSO AVE",
-    "Zip Code": "63123",
-    "Locator": "25H220591",
-    "Quote ID": "565705",
-    "Quote Amount": "Pending",
-    "Closing Date": "01/20/2027",
     "Stage": "In Progress",
     "Submitted By": "Cary Cary"
   },
