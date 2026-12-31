@@ -957,17 +957,6 @@
     "Submitted By": "Cary Cary"
   },
   {
-    "Seller Name": "BEN WILHOIT",
-    "Service Address": "3531 GILES AVE",
-    "Zip Code": "63116",
-    "Locator": "41830003200",
-    "Quote ID": "565249",
-    "Quote Amount": "$4487.53",
-    "Closing Date": "01/12/2027",
-    "Stage": "Pending Close",
-    "Submitted By": "Cary Cary"
-  },
-  {
     "Seller Name": "MICHAEL L & DIANE E ANTHES",
     "Service Address": "4060 MCREE AVE",
     "Zip Code": "63110",
@@ -1760,6 +1749,17 @@
     "Submitted By": "Cary Cary"
   },
   {
+    "Seller Name": "BETTY J BECTON",
+    "Service Address": "5970 MIMIKA AVE",
+    "Zip Code": "63147",
+    "Locator": "58060001600",
+    "Quote ID": "565920",
+    "Quote Amount": "$4522.71",
+    "Closing Date": "01/20/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
     "Seller Name": "MINH QUANG NGUYEN",
     "Service Address": "9949 BROOK AVE-63125",
     "Zip Code": "63125",
@@ -1855,6 +1855,39 @@
     "Quote ID": "565103",
     "Quote Amount": "$636.14",
     "Closing Date": "01/20/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "CYPRESS 2017 LLC",
+    "Service Address": "4109 STONEHART DR",
+    "Zip Code": "63074",
+    "Locator": "12M330184",
+    "Quote ID": "565915",
+    "Quote Amount": "$3355.55",
+    "Closing Date": "01/21/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "CYPRESS 2017 LLC",
+    "Service Address": "10945 SPRING AVE",
+    "Zip Code": "63074",
+    "Locator": "12M330184",
+    "Quote ID": "565911",
+    "Quote Amount": "$3414.93",
+    "Closing Date": "01/21/2027",
+    "Stage": "Pending Close",
+    "Submitted By": "Cary Cary"
+  },
+  {
+    "Seller Name": "CYPRESS 2017 LLC",
+    "Service Address": "10941 SPRING AVE",
+    "Zip Code": "63074",
+    "Locator": "12M330184",
+    "Quote ID": "565909",
+    "Quote Amount": "$4887.06",
+    "Closing Date": "01/21/2027",
     "Stage": "Pending Close",
     "Submitted By": "Cary Cary"
   },
@@ -2013,17 +2046,6 @@
     "Submitted By": "Cary Cary"
   },
   {
-    "Seller Name": "BETTY J BECTON",
-    "Service Address": "5970 MIMIKA AVE",
-    "Zip Code": "63147",
-    "Locator": "58060001600",
-    "Quote ID": "565920",
-    "Quote Amount": "Pending",
-    "Closing Date": "01/20/2027",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
     "Seller Name": "CYPRESS 2017 LLC",
     "Service Address": "4103 GARDENVIEW DR",
     "Zip Code": "63074",
@@ -2069,17 +2091,6 @@
   },
   {
     "Seller Name": "CYPRESS 2017 LLC",
-    "Service Address": "4109 STONEHART DR",
-    "Zip Code": "63074",
-    "Locator": "12M330184",
-    "Quote ID": "565915",
-    "Quote Amount": "Pending",
-    "Closing Date": "01/21/2027",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "CYPRESS 2017 LLC",
     "Service Address": "4105 STONEHART DR",
     "Zip Code": "63074",
     "Locator": "12M330184",
@@ -2113,32 +2124,10 @@
   },
   {
     "Seller Name": "CYPRESS 2017 LLC",
-    "Service Address": "10945 SPRING AVE",
-    "Zip Code": "63074",
-    "Locator": "12M330184",
-    "Quote ID": "565911",
-    "Quote Amount": "Pending",
-    "Closing Date": "01/21/2027",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "CYPRESS 2017 LLC",
     "Service Address": "10943 SPRING AVE",
     "Zip Code": "63074",
     "Locator": "12M330184",
     "Quote ID": "565910",
-    "Quote Amount": "Pending",
-    "Closing Date": "01/21/2027",
-    "Stage": "In Progress",
-    "Submitted By": "Cary Cary"
-  },
-  {
-    "Seller Name": "CYPRESS 2017 LLC",
-    "Service Address": "10941 SPRING AVE",
-    "Zip Code": "63074",
-    "Locator": "12M330184",
-    "Quote ID": "565909",
     "Quote Amount": "Pending",
     "Closing Date": "01/21/2027",
     "Stage": "In Progress",
